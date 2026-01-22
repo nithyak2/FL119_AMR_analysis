@@ -1,0 +1,27 @@
+## file paths for calculate RPKG:
+# path to gene lengths
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/megares_database_v3.00_genelenths.tsv
+#
+# file path to microbe census summary
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/step5_MicrobeCensus/mc_summary_merged.txt
+#
+# file path to AMR plus plus results (merged)
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/fl119_AMRplusplus_merged_out/Results/SNPconfirmed_dedup_AMR_analytic_matrix.csv
+# 
+# output file name (merged)
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/fl119_AMRplusplus_merged_out/Results/SNPconfirmed_dedup_AMR_RPKG_merged.csv
+#
+# file path to AMR plus plus results (paired end)
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/fl119_AMRplusplus_out/Results/SNPconfirmed_dedup_AMR_analytic_matrix.csv
+# 
+# output file name (paired end)
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/fl119_AMRplusplus_out/Results/SNPconfirmed_dedup_AMR_RPKG_all.csv
+# 
+# file path to microbe census summary (fl100)
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/fl100_AMRplusplus_merged_out/Results/fl100_mc.txt
+#
+# file path to AMR plus plus results (fl100)
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/fl100_AMRplusplus_merged_out/Results/SNPconfirmed_dedup_AMR_analytic_matrix.csv
+# 
+# output file name (fl100)
+/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/AMRplusplus/fl100_AMRplusplus_merged_out/Results/SNPconfirmed_dedup_AMR_RPKG_fl100.csv

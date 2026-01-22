@@ -1,0 +1,49 @@
+# Data files - don't track large sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.fasta
+*.fna
+*.fa
+
+# Nextflow working files
+work/
+.nextflow*
+*.html
+timeline*.html
+report*.html
+trace*.txt
+
+# R files
+.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs (may want to keep some small logs)
+*.log
+slurm-*.out
+
+# Large compressed files
+*.tar.gz
+*.zip
+*.tar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large results - document location instead
+full_results/
+
+# Any personal notes you don't want public
+NOTES_private.md

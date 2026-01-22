@@ -1,0 +1,12 @@
+# Notes on AMR pipeline for FL119 updated 12/4/25
+# cloned git repository with
+git clone https://github.com/Microbial-Ecology-Group/AMRplusplus.git
+# followed instructions on the read me almost exactly
+# downgraded Nextflow to version 24 after creating conda environment suggested in the read me
+source activate AMR++_env
+conda install bioconda::nextflow=24*
+# run with run_AMR++_slurm_fl119.sh
+nextflow run main_AMR++.nf --threads 8 --pipeline resistome \
+--reads "/quobyte/dglemaygrp/BACKED-UP/nkumar/FL119_yogurt/data/regularseq_NOVA1283P/step2_fastp/pairedend/*_R{1,2}_paired.fastq.gz" \
+--output "fl119_AMRplusplus_out" 
+
