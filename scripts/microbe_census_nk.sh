@@ -42,7 +42,6 @@ pigz -dc "$file" > "$file_unzip"
 
 # Run MicrobeCensus on merged reads
 run_microbe_census.py "$file_unzip" "${mc_outdir_merged}/${STEM}_mc.txt" \
-  -l 150 \
   -t 8 \
   -n 100000000
 
